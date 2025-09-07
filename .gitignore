@@ -1,0 +1,71 @@
+##################################
+# Unity
+##################################
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+# Auto-generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# Debug / Cache
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+
+##################################
+# Visual Studio
+##################################
+.vs/
+*.dbmdl
+*.bak
+*.log
+*.ldf
+*.ndf
+*.rdl.data
+*.rdl.designer.cs
+*.pfx
+*.publishsettings
+Generated_Code/
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Visual Studio Code / Cursor
+.vscode/
+.idea/
+*.code-workspace
+
+##################################
+# OS - Windows
+##################################
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+##################################
+# OS - macOS
+##################################
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
